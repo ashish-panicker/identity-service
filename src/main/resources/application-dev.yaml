@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:mariadb://localhost:3306/identity_db
+    username: spring_user
+    password: password
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        highlight_sql: true
+        type:
+          descriptor:
+            sql:
+              basic_binder: WARN
+        hbm2ddl:
+          auto: update
+logging:
+  level:
+    root: WARN
+    com.example.identity: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: WARN
